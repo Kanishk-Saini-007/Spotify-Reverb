@@ -47,8 +47,3 @@ Built with AGP 8.2.2, Kotlin 1.9.0, Compose BOM 2023.10.01, `compileSdk` 34, `mi
 
 - All artists, playlists and track names are fictional sample data.
 - Package name: `com.example.spotifyreverb`.
-
----
-
-**Kanishk Saini** - N099
-App Development Club (ADC), Task 2: App UI Recreation and Redesign
