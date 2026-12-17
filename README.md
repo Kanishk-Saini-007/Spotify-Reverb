@@ -27,12 +27,21 @@ The app is fully offline: no network calls, no accounts, no backend. Every list 
 
 Captured from a Pixel 7 emulator (API 37.2) running the app built from this project.
 
-| | |
-|:---:|:---:|
-| ![Home screen running in the emulator](screenshots/emulator-home.jpg) | ![Now Playing screen in the emulator](screenshots/emulator-now-playing.jpg) |
-| **Home** - hero card, filter chips, Jump back in, Made for you, dock and bottom nav | **Now Playing** - artwork, lime progress, transport controls, Up next queue |
-| ![HomeScreen.kt in the editor with the running app beside it](screenshots/android-studio-home-screen.jpg) | ![LibraryScreen.kt in the editor with the running app beside it](screenshots/android-studio-library-screen.jpg) |
-| **HomeScreen.kt** in the editor, app running beside it | **LibraryScreen.kt** in the editor, app running beside it |
+**1. Home screen running in the emulator**
+
+![Home screen running in the emulator](screenshots/emulator-home.jpg)
+
+**2. Now Playing screen running in the emulator**
+
+![Now Playing screen running in the emulator](screenshots/emulator-now-playing.jpg)
+
+**3. HomeScreen.kt in the editor, with the running app beside it**
+
+![HomeScreen.kt in the editor with the running app beside it](screenshots/android-studio-home-screen.jpg)
+
+**4. LibraryScreen.kt in the editor, with the running app beside it**
+
+![LibraryScreen.kt in the editor with the running app beside it](screenshots/android-studio-library-screen.jpg)
 
 ## Running it
 
